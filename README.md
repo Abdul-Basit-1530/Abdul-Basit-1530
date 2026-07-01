@@ -11,10 +11,10 @@
   <a href="tel:+923225582283">
     <img src="https://img.shields.io/badge/Phone-%2B92%20322%205582283-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
   </a>
-  <a href="https://github.com/">
+  <a href="https://github.com/Abdul-Basit-1530/Abdul-Basit-1530">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/">
+  <a href="https://www.linkedin.com/in/muhammad-abdul-basit-b66726285/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
 </p>
